@@ -186,7 +186,7 @@
 .adm-table.exp-table:not(.cards) { min-width: 0; table-layout: fixed; }
 .exp-table th, .exp-table td { padding: 9px 2px; white-space: nowrap; }
 .exp-table th:nth-child(1), .exp-table td:nth-child(1) { width: 18px; text-align: center; }
-.exp-table th:nth-child(2), .exp-table td:nth-child(2) { width: 5.7em; }
+.exp-table th:nth-child(2), .exp-table td:nth-child(2) { width: 7.4em; }
 .exp-table th:nth-child(3), .exp-table td:nth-child(3) { width: 2.7em; }
 .exp-table th:nth-child(5), .exp-table td:nth-child(5) { width: 5.3em; text-align: right; }
 .exp-table th:nth-child(6), .exp-table td:nth-child(6) { width: 3.6em; }
@@ -197,7 +197,7 @@
   .exp-form .adm-row { flex-wrap: wrap; }
   .exp-form .adm-row input[type="date"] { flex: 1 1 140px; }
   .exp-form .adm-row input[type="number"] { flex: 1 1 120px; }
-  .exp-form .adm-row .adm-radio { flex: 1 1 100%; order: -1; }
+  .exp-form .adm-row:first-child .adm-radio { flex: 1 1 100%; order: -1; }
   .exp-table { font-size: .8rem; }
   .exp-table th { font-size: .7rem; }
 }
@@ -208,3 +208,9 @@
 .exp-cat td:first-child { width: auto; color: inherit; }
 .exp-cat td:last-child { text-align: right; }
 .exp-cat tr.grp td { background: #f6f1e8; color: var(--brand); font-weight: 700; border-top: 2px solid #e6dcc9; }
+/* 경비: 목록 안 수정 폼 (수정 중인 줄 바로 아래) */
+.exp-table tr.editing td { background: #fff8e6; }
+.exp-table tr.exp-edit td { width: auto; white-space: normal; text-align: left; padding: 10px; background: #fffdf6; border-top: 0; }
+.exp-table tr.exp-edit .exp-form { margin: 0; }
+.exp-table .unsettled { color: #d32f2f; font-weight: 700; }
+.exp-table tfoot tr.unsettled-sum td { color: #d32f2f; border-top: 1px solid #e6dcc9; }
